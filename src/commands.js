@@ -1,4 +1,4 @@
-let donguAktif = false; // Döngünün çalışıp çalışmadığını kontrol eder
+ let donguAktif = false; // Döngünün çalışıp çalışmadığını kontrol eder
 
 // Komutun yazıldığı grupta döngüyü başlatır
 bot.onText(/\/baslat/, async (msg) => {
