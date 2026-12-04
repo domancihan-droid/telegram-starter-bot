@@ -1,4 +1,4 @@
-const TelegramBot = require('node-telegram-bot-api');
+ const TelegramBot = require('node-telegram-bot-api');
 
 // Buraya BotFather'dan aldığınız tokeni tırnak işaretleri arasına yapıştırın
 const token = '9125553958:AAFHOSoKoFUiNpPL9Qq6_2N8f0-_RUB0txk';
